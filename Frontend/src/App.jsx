@@ -9,7 +9,7 @@ const LOADING_STEPS = [
   { text: "Extracting text & formatting PDF...", icon: FileText },
   { text: "Generating semantic vector embeddings...", icon: Cpu },
   { text: "Querying vector database with RAG...", icon: Search },
-  { text: "Evaluating match score via Llama 3.2...", icon: BrainCircuit }
+  { text: "Evaluating match score via Openai/gpt-oss-120b...", icon: BrainCircuit }
 ];
 
 export default function App() {
@@ -87,7 +87,7 @@ export default function App() {
               <h1 className="text-lg font-bold bg-gradient-to-r from-white via-slate-200 to-indigo-300 bg-clip-text text-transparent">
                 ATS Intelligence Hub
               </h1>
-              <p className="text-xs text-slate-400 font-medium">Local RAG Engine • Llama 3.2</p>
+              <p className="text-xs text-slate-400 font-medium">Powered by RAG Engine </p>
             </div>
           </div>
         </div>
